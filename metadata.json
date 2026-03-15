@@ -1,0 +1,5 @@
+{
+  "name": "AICG漫剧",
+  "description": "专业的网文改编漫剧技能包，覆盖类型确定、剧情拆解、分集标注、剧本创作、内容修订全流程，并生成Seedance2.0分镜提示词。",
+  "requestFramePermissions": []
+}
